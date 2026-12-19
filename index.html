@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>El Rincón de Pepe — Asados y pollo al carbón a domicilio en La Habana</title>
+    <meta
+      name="description"
+      content="El Rincón de Pepe: pollo asado al carbón, costillas, cordero, pierna, paleta y cerdo asado para disfrutar en familia. Domicilio gratis en Ciudad de La Habana, Ciudad de Matanzas y Norte y Centro de Mayabeque."
+    />
+    <meta name="theme-color" content="#d62828" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/store.js"></script>
+  </head>
+  <body data-page="home">
+    <header id="app-header"></header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <span class="eyebrow" id="open-badge"><span class="dot"></span> Abierto ahora · Domicilio gratis en La Habana, Matanzas y Mayabeque</span>
+            <h1>Asados con <span class="hl">sabor y cubanía</span>, directo a tu puerta.</h1>
+            <p class="hero-lead">
+              El Rincón de Pepe le trae estas deliciosas ofertas para disfrutar en familia desde la comodidad
+              del hogar. Ponga en descanso su cocina: nosotros cocinamos.
+            </p>
+
+            <div style="margin-top: 26px; display: flex; gap: 12px; flex-wrap: wrap">
+              <a class="btn btn-primary btn-lg" href="#menu">Ver el menú ↓</a>
+              <a class="btn btn-outline btn-lg" href="#como-funciona">Cómo funciona</a>
+            </div>
+
+            <div class="hero-trust">
+              <span>🚕 Domicilio gratis en Ciudad de La Habana, Ciudad de Matanzas y Norte y Centro de Mayabeque</span>
+              <span>🍖 Pedidos para 5 a 70 personas</span>
+              <span>💵 Precios en USD · pago en línea o al recibir</span>
+            </div>
+          </div>
+
+          <div class="hero-art" aria-hidden="true">
+            <div class="hero-blob"></div>
+            <div class="plate">🍖</div>
+            <div class="float-card fc-1">
+              <span class="fc-emoji">🍗</span>
+              <span>Pollo al carbón<small>Desde $55 · para 5 personas</small></span>
+            </div>
+            <div class="float-card fc-2">
+              <span class="fc-emoji">🚕</span>
+              <span>Domicilio gratis<small>En La Habana, Matanzas y Mayabeque</small></span>
+            </div>
+            <div class="float-card fc-3">
+              <span class="fc-emoji">🐖</span>
+              <span>Cerdo asado<small>De 50 a 140 lb · hasta 70 personas</small></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="menu">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>El menú de Pepe</h2>
+              <p>Elige el tamaño según cuántas personas van a comer. Precios en USD.</p>
+            </div>
+          </div>
+
+          <div id="restaurant-root"></div>
+
+          <div class="menu-layout" id="menu-layout">
+            <section aria-label="Menú de El Rincón de Pepe">
+              <div class="tabs" id="menu-tabs" role="tablist" aria-label="Categorías del menú"></div>
+              <div id="menu-groups"></div>
+            </section>
+
+            <aside class="cart-aside" aria-label="Tu pedido">
+              <div id="cart-root"></div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="cobertura">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Llegamos a La Habana, Matanzas y Mayabeque</h2>
+              <p>
+                Transporte incluido (gratis) en Ciudad de La Habana, Ciudad de Matanzas y el Norte y Centro de
+                Mayabeque. Estas son las zonas con costo adicional:
+              </p>
+            </div>
+          </div>
+
+          <h3 class="menu-group-title">✅ Domicilio gratis</h3>
+          <ul class="chips-row" id="zone-list" style="flex-wrap: wrap; overflow: visible; margin-bottom: 22px" aria-label="Zonas con domicilio gratis"></ul>
+
+          <h3 class="menu-group-title">📍 Zonas con costo adicional</h3>
+          <ul class="chips-row" id="zone-cost-list" style="flex-wrap: wrap; overflow: visible" aria-label="Zonas con costo adicional de mensajería"></ul>
+        </div>
+      </section>
+
+      <section class="section" id="como-funciona">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>¿Cómo funciona?</h2>
+              <p>Tres pasos y tu asado llega listo para compartir en familia.</p>
+            </div>
+          </div>
+
+          <div class="steps">
+            <article class="step-card">
+              <div class="step-num">1</div>
+              <h3>Elige tu asado</h3>
+              <p>Pollo al carbón, costillas y cordero, pierna o paleta, o cerdo asado. Escoge el tamaño según cuántas personas van a comer.</p>
+            </article>
+            <article class="step-card">
+              <div class="step-num">2</div>
+              <h3>Haz tu pedido</h3>
+              <p>Escribe tu nombre, teléfono, dirección y zona de entrega. Elige pago en línea o efectivo al recibir.</p>
+            </article>
+            <article class="step-card">
+              <div class="step-num">3</div>
+              <h3>Recibe en tu casa</h3>
+              <p>Preparamos tu pedido y lo llevamos hasta tu puerta. El domicilio es gratis en Ciudad de La Habana, Ciudad de Matanzas y Norte y Centro de Mayabeque.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="cta-band">
+            <div>
+              <h2>¿No se preocupe por qué servir? ¡Pida a Pepe!</h2>
+              <p>
+                Ponga en descanso su cocina. Haga su pedido en línea, elija su municipio
+                y reciba su asado listo para disfrutar en familia.
+              </p>
+            </div>
+            <a class="btn btn-light btn-lg" href="#menu">Hacer mi pedido →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="mobile-cart-bar" id="mobile-cart-bar"></div>
+
+    <footer id="app-footer"></footer>
+    <div id="toast-root" aria-live="polite"></div>
+  </body>
+</html>

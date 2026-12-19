@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ingresar — El Rincón de Pepe</title>
+    <meta name="description" content="Ingresa al panel de El Rincón de Pepe para gestionar pedidos y el menú." />
+    <meta name="theme-color" content="#d62828" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/login.js"></script>
+  </head>
+  <body data-page="login">
+    <header id="app-header"></header>
+
+    <main class="container page-top">
+      <div class="login-layout">
+        <section class="card">
+          <h2>Ingresa al panel</h2>
+          <p class="card-sub">Gestiona los pedidos y el menú de El Rincón de Pepe.</p>
+
+          <form id="login-form" novalidate>
+            <div class="form-grid" style="grid-template-columns: 1fr">
+              <div class="field">
+                <label for="email">Correo electrónico</label>
+                <input
+                  class="input"
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="pepe@rinconpepe.cu"
+                  autocomplete="username"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="password">Contraseña</label>
+                <input
+                  class="input"
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="••••••••"
+                  autocomplete="current-password"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-error hidden" id="login-error" role="alert"></div>
+            <button type="submit" class="btn btn-primary btn-block btn-lg" style="margin-top: 20px">
+              Ingresar
+            </button>
+          </form>
+
+          <p class="small muted" style="margin-top: 14px">
+            ¿Eres cliente? No necesitas cuenta: <a href="index.html#menu" style="color: var(--brand-dark); font-weight: 600">vuelve al menú</a> y haz tu pedido.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Cuenta de demostración</h2>
+          <p class="card-sub">Toca la cuenta para completar el formulario. Luego pulsa «Ingresar».</p>
+          <div class="demo-accounts" id="demo-accounts"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer id="app-footer"></footer>
+    <div id="toast-root" aria-live="polite"></div>
+  </body>
+</html>
